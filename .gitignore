@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+venv_new/
+.env
+
+# Temporary detection files
+static/uploads/*
+static/results/*
+static/reports/*
+
+# Training outputs
+runs/
+sahi_output/
+
+# Dataset files
+dataset/raw/
+dataset/merged_river/
+dataset/roboflow_export/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
